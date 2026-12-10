@@ -6,6 +6,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -53,4 +54,12 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
