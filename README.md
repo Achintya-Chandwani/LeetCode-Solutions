@@ -19,6 +19,7 @@
 ## String
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Dynamic Programming
@@ -57,9 +58,34 @@
 ## Hash Table
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+## Sliding Window
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
