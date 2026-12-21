@@ -9,7 +9,6 @@ public:
         vector<int> freq_p(26,0);
         vector<int> window(26,0);
         
-        //first window
         for(int i=0;i<p_len;i++){
             freq_p[p[i]-'a']++;
             window[s[i]-'a']++;
