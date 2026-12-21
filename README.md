@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
@@ -47,6 +48,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 ## Merge Sort
 |  |
 | ------- |
@@ -59,6 +61,7 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
@@ -72,6 +75,7 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -88,4 +92,8 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+## Treap
+|  |
+| ------- |
+| [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 <!---LeetCode Topics End-->
