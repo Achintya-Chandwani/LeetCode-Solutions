@@ -7,6 +7,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1882-process-tasks-using-servers](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
@@ -51,6 +52,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
+| [1882-process-tasks-using-servers](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
 ## Merge Sort
 |  |
 | ------- |
