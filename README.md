@@ -8,6 +8,7 @@
 | [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1882-process-tasks-using-servers](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
+| [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
@@ -53,6 +54,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 | [1882-process-tasks-using-servers](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
+| [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 ## Merge Sort
 |  |
 | ------- |
@@ -67,6 +69,7 @@
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
+| [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
