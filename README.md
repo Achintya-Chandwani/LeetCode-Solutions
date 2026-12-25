@@ -11,6 +11,7 @@
 | [1882-process-tasks-using-servers](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2364-count-number-of-bad-pairs](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2364-count-number-of-bad-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2364-count-number-of-bad-pairs](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2364-count-number-of-bad-pairs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 | [1590-make-sum-divisible-by-p](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2364-count-number-of-bad-pairs](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2364-count-number-of-bad-pairs) |
 ## Simulation
 |  |
 | ------- |
@@ -109,4 +112,8 @@
 |  |
 | ------- |
 | [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
+## Counting
+|  |
+| ------- |
+| [2364-count-number-of-bad-pairs](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2364-count-number-of-bad-pairs) |
 <!---LeetCode Topics End-->
