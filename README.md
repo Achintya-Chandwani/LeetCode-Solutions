@@ -26,6 +26,7 @@
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -104,10 +105,12 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 ## Treap
 |  |
 | ------- |
@@ -116,4 +119,12 @@
 |  |
 | ------- |
 | [2364-count-number-of-bad-pairs](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2364-count-number-of-bad-pairs) |
+## String Matching
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
