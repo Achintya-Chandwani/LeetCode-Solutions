@@ -16,6 +16,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -31,6 +32,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -99,22 +101,26 @@
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Hash Function
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Treap
 |  |
 | ------- |
@@ -128,9 +134,15 @@
 | ------- |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 <!---LeetCode Topics End-->
