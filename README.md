@@ -27,6 +27,7 @@
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -97,15 +98,18 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 ## Hash Function
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -123,8 +127,10 @@
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->
