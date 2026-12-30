@@ -31,6 +31,7 @@
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1745-palindrome-partitioning-iv](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1745-palindrome-partitioning-iv) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1745-palindrome-partitioning-iv](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1745-palindrome-partitioning-iv) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 ## Greedy
 |  |
