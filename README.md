@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
@@ -100,18 +101,21 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Hash Function
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
@@ -132,12 +136,14 @@
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
@@ -145,4 +151,8 @@
 |  |
 | ------- |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
