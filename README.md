@@ -59,6 +59,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0203-remove-linked-list-elements](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -157,4 +158,8 @@
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0214-shortest-palindrome) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
