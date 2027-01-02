@@ -12,6 +12,7 @@
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2295-replace-elements-in-an-array](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/2364-count-number-of-bad-pairs) |
+| [3478-choose-k-elements-with-maximum-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3478-choose-k-elements-with-maximum-sum) |
 ## Binary Search
 |  |
 | ------- |
@@ -67,6 +68,7 @@
 | [0480-sliding-window-median](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0480-sliding-window-median) |
 | [1882-process-tasks-using-servers](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
+| [3478-choose-k-elements-with-maximum-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3478-choose-k-elements-with-maximum-sum) |
 ## Merge Sort
 |  |
 | ------- |
@@ -162,4 +164,8 @@
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
+## Sorting
+|  |
+| ------- |
+| [3478-choose-k-elements-with-maximum-sum](https://github.com/Achintya-Chandwani/LeetCode-Solutions/tree/master/3478-choose-k-elements-with-maximum-sum) |
 <!---LeetCode Topics End-->
